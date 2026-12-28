@@ -1,0 +1,15 @@
+{
+  "skills": {
+    "design-taste-frontend": {
+      "computedHash": "885144af31d84c86a175239f5afed5a1873440fb5238efd2c8ea100b48f9d445",
+      "source": "../taste-skill-main",
+      "sourceType": "local"
+    },
+    "taste-copywriting": {
+      "computedHash": "a28154560b68fb4e0c659df38eee0569394133d0bb15ab16b6d527a295ed11b0",
+      "source": "../taste-skill-main",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}
